@@ -33,35 +33,77 @@ I am passionate about building real-world full-stack web applications using mode
 - Vercel
 - Render
 
+## 🚀 Featured Projects
 
-## 🚀 Projects
+### 🛒 1. PocketStore – Multi-Tenant E-Commerce Platform
 
-### 🌍 ShareServe
-Hyperlocal service and sharing platform.
+A full-stack e-commerce platform connecting local shop owners with customers.
 
-Features:
-- Authentication
-- Services Marketplace
-- Item Sharing
-- Dashboard System
-- Responsive UI
+**Key Features:**
+- Customer and shop-owner registration and authentication.
+- Product listings and shopping cart.
+- Online ordering and order management.
+- Inventory management.
+- POS billing and digital invoices.
+- Customer purchase history.
+- Role-based access and admin dashboard.
+- Multi-tenant architecture for independent shop management.
 
-Live:
-https://share-chi-henna.vercel.app/
+🔗 **Live Demo:** [PocketStore](https://pocketstore-six.vercel.app/)
 
+💻 **Source Code:** [GitHub Repository](https://github.com/Himanshu130804/pocketstore)
 
-### 🎓 CampusConnect
-College community platform.
+### 🎓 2. AcadNexus – Multi-Institution Academic Management Platform
 
-Features:
-- Student/Teacher Accounts
-- Role Based Access
-- Posts
-- Notes Sharing
-- Admin Verification
-  
-Live:
-https://campus-connect-lovat-two.vercel.app/
+A multi-institution platform that brings attendance, continuous assessments, official results and academic history into one place while maintaining strict data isolation between institutions.
+
+**Key Features:**
+- Seven role-specific workspaces: Platform Owner, Vice Chancellor, Institution Admin, Staff, Teacher, EDP and Student.
+- Attendance and continuous assessment management.
+- Official result upload, validation and controlled publishing.
+- Version-controlled results to preserve historical academic records.
+- Role-specific dashboards.
+- Explainable attention signals for academic monitoring.
+- What-if target planner to help students and teachers track academic progress.
+
+🔗 **Live Demo:** [AcadNexus](https://acad-nexus-q4tr-kappa.vercel.app/)
+
+💻 **Source Code:** [GitHub Repository](https://github.com/Himanshu130804/AcadNexus)
+
+### 🌍 3. ShareServe – Hyperlocal Service & Sharing Platform
+
+A platform designed to connect people through local services and item sharing.
+
+**Key Features:**
+- User authentication.
+- Services marketplace.
+- Item-sharing functionality.
+- User dashboard.
+- Responsive user interface.
+
+🔗 **Live Demo:** [ShareServe](https://share-chi-henna.vercel.app/)
+
+### 🏫 4. CampusConnect – College Community Platform
+
+A college community platform designed to facilitate communication and resource sharing between students and teachers.
+
+**Key Features:**
+- Student and teacher accounts.
+- Role-based access control.
+- Community posts.
+- Notes-sharing functionality.
+- Admin verification system.
+
+🔗 **Live Demo:** [CampusConnect](https://campus-connect-lovat-two.vercel.app/)
+
+---
+
+## 🎯 Currently Focusing On
+
+- Building scalable full-stack web applications.
+- Strengthening Data Structures & Algorithms.
+- Improving backend development and database design.
+- Exploring better software architecture and development practices.
 
 
 ## 📫 Connect With Me
